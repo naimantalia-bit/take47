@@ -94,10 +94,11 @@ dd{margin:0;color:var(--soft)}
 
 .trail{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);align-items:end}
 .trail p{margin-top:20px}
-.btb{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
-.btb h2{font-size:clamp(44px,5.6vw,80px)}
-.btb h3{margin:clamp(24px,3vw,40px) 0 0}
-.btb h3+p{margin-top:8px;color:var(--soft)}
+.btb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,3vw,44px) clamp(20px,2.6vw,40px);margin-top:clamp(32px,4vw,56px)}
+.btb .player button svg{width:72px;padding:21px}
+.btb h3{margin:20px 0 6px}
+.btb h3+p{color:var(--soft)}
+#breach .lead{margin-top:20px}
 
 /* campaign */
 .poster{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,88px);align-items:end}
@@ -200,7 +201,7 @@ footer h2{font-size:clamp(40px,5vw,72px)}
 .legal{margin-top:clamp(36px,4vw,56px);font-size:15px;color:var(--soft);max-width:78ch}
 
 @media(max-width:820px){
- .two,.key,.trail,.btb,.poster,.note,.lin,footer .g{grid-template-columns:minmax(0,1fr)}
+ .two,.key,.trail,.poster,.note,.lin,footer .g{grid-template-columns:minmax(0,1fr)}
  .brief dl div{grid-template-columns:minmax(0,1fr)}
  .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*clamp(18px,4.5vw,56px));padding-inline:clamp(18px,4.5vw,56px);scroll-padding-inline:clamp(18px,4.5vw,56px);padding-bottom:12px}
  .strip li{flex:0 0 min(62vw,280px);scroll-snap-align:start}
@@ -328,12 +329,22 @@ footer h2{font-size:clamp(40px,5vw,72px)}
 </section>
 
 <section id="breach" class="deep">
- <div class="w trail btb">
-  <div class="player">
-   <video id="v-overtime" src="media/btb-overtime.mp4" poster="media/btb-overtime.jpg" playsinline preload="metadata" controlslist="nodownload" aria-label="Behind the Breach: Overtime"></video>
-   <button type="button" aria-label="Play Overtime"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.4.6 9.4 5 2.4 9.4z" fill="currentColor"/></svg></button>
+ <div class="w">
+  <h2>Behind the Breach</h2><p class="lead">What happens on set when the director isn’t shouting “Again!” Made for the feed, under fifteen seconds at a time.</p>
+  <div class="btb">
+   <div><div class="player">
+    <video id="v-overtime" src="media/btb-overtime.mp4" poster="media/btb-overtime.jpg" playsinline preload="metadata" controlslist="nodownload" aria-label="Behind the Breach: Overtime"></video>
+    <button type="button" aria-label="Play Overtime"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.4.6 9.4 5 2.4 9.4z" fill="currentColor"/></svg></button>
+   </div><h3>Overtime</h3><p>The Gentleman has a question about his hours.</p></div>
+   <div><div class="player">
+    <video id="v-inside-job" src="media/btb-inside-job.mp4" poster="media/btb-inside-job.jpg" playsinline preload="metadata" controlslist="nodownload" aria-label="Behind the Breach: The Inside Job"></video>
+    <button type="button" aria-label="Play The Inside Job"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.4.6 9.4 5 2.4 9.4z" fill="currentColor"/></svg></button>
+   </div><h3>The Inside Job</h3><p>He’s tried every entrance. The makeup artist has a suggestion.</p></div>
+   <div><div class="player">
+    <video id="v-temporary" src="media/btb-temporary.mp4" poster="media/btb-temporary.jpg" playsinline preload="metadata" controlslist="nodownload" aria-label="Behind the Breach: Temporary"></video>
+    <button type="button" aria-label="Play Temporary"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.4.6 9.4 5 2.4 9.4z" fill="currentColor"/></svg></button>
+   </div><h3>Temporary</h3><p>The Cloud Engineer answers two simple questions about his job.</p></div>
   </div>
-  <div><h2>Behind the Breach</h2><p class="lead">What happens on set when the director isn’t shouting “Again!” Made for the feed, twelve seconds at a time.</p><h3>Overtime</h3><p>The Gentleman has a question about his hours.</p></div>
  </div>
 </section>
 
